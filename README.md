@@ -1,16 +1,5 @@
 <div align="center">
 
-
-
- 
-
-
-
-
-
-
-
-
 <!-- BANNER: Replace with your project banner (recommended 1280×400) -->
 🧠 AI Business OS
 ## The AI Business Operating System
@@ -26,6 +15,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
  
 [Overview](#-overview) •
 [Features](#-key-features) •
